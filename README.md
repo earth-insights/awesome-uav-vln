@@ -65,6 +65,21 @@
 > **A complete collection of UAV-VLN methods**
 
 ### 2026
+- **[AirForesight]AirForesight: Current-to-Future Spatial Map Imagination with Cross-Space Planning Consistency for UAV-VLN** - Liu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2608.12835) | 💻 [Code](https://github.com/iLearn-Lab/MM26-AirForesight)
+  - 📝 **Learns current-map and future-map representations from multi-view observations for UAV waypoint prediction via cross-space planning consistency.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Vicuna-7B
+
+- **[AirNav]AirNav: A Large-Scale UAV Vision-and-Language Navigation Dataset with Natural and Diverse Instructions** - Cai et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2601.03707) | 💻 [Code](https://github.com/nopride03/AirNav)
+  - 📝 **Built a large-scale real-world UAV VLN benchmark with persona-diverse natural instructions and proposed AirVLN-R1, an MLLM trained with an SFT+GRPO reinforcement fine-tuning paradigm.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen-VL2.5-7B
+
+- **[AirUniNav]AirUniNav: Unified Vision-Language Navigation for UAVs in Indoor and Outdoor Scenes** - Luo et al.
+  - 📄 [Paper](https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176834454.46554529/v1) 
+  - 📝 **Built a 2.4M indoor-outdoor joint dataset and trained a unified video-MLLM UAV navigation agent with vision-text token interaction and time-decay dynamic frame sampling.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen2-7B
+
 - **[NavDreamer]NavDreamer: Video Models as Zero-Shot 3D Navigators** - Huang et al. 
   - 📄 [Paper](https://arxiv.org/pdf/2602.09765) | 🌍 [Web](https://xinjiu612.github.io/NavDreamer)
   - 📝**Leverages video generation (Wan2.6) for future-view planning and \(\pi^3\) for trajectory waypoint extraction.**
@@ -171,6 +186,21 @@
 ## 🧠 End-to-End UAV-VLN Models
 > **Trainable models that directly map vision+language to actions**
 
+- **[AirForesight]AirForesight: Current-to-Future Spatial Map Imagination with Cross-Space Planning Consistency for UAV-VLN** - Liu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2608.12835) | 💻 [Code](https://github.com/iLearn-Lab/MM26-AirForesight)
+  - 📝 **Learns current-map and future-map representations from multi-view observations for UAV waypoint prediction via cross-space planning consistency.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Vicuna-7B
+
+- **[AirNav]AirNav: A Large-Scale UAV Vision-and-Language Navigation Dataset with Natural and Diverse Instructions** - Cai et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2601.03707) | 💻 [Code](https://github.com/nopride03/AirNav)
+  - 📝 **Built a large-scale real-world UAV VLN benchmark with persona-diverse natural instructions and proposed AirVLN-R1, an MLLM trained with an SFT+GRPO reinforcement fine-tuning paradigm.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen-VL2.5-7B
+
+- **[AirUniNav]AirUniNav: Unified Vision-Language Navigation for UAVs in Indoor and Outdoor Scenes** - Luo et al.
+  - 📄 [Paper](https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176834454.46554529/v1) 
+  - 📝 **Built a 2.4M indoor-outdoor joint dataset and trained a unified video-MLLM UAV navigation agent with vision-text token interaction and time-decay dynamic frame sampling.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen2-7B
+  
 - **[AerialVLA] AerialVLA: A Vision-Language-Action Model for UAV Navigation via Minimalist End-to-End Control** - Xu et al. 
   - 📄 [Paper](https://arxiv.org/pdf/2603.14363) | 💻 [Code](https://github.com/XuPeng23/AerialVLA)
 
@@ -272,6 +302,7 @@
 | **[AVDN](https://sites.google.com/view/aerial-vision-and-dialog/home)** | Global satellite | 3,064  | Dialog-based / Mixed | RGB | Real | xView  satellite  |
 | **[HaL-13k](https://modelscope.cn/datasets/Reynard/HaL-13k/files)** | OpenUAV | 13k |High-level  | RGB, LiDAR,PC | Virtual | Multi-UAV|
 | **[OpenUAV](https://huggingface.co/datasets/wangxiangyu0814/TravelUAV)** | 22 diverse scenes  | 12k | Hybrid| RGB-D(5), LiDAR, IMU, GPS | Virtual |urban,rural,forest,desert|
+| **[AirNav](https://github.com/nopride03/AirNav)** |SensatUrban/CityRefer | 127k | High-level |RGB | Real | 10 user personas|
 
 > [!Note]
 > - **Scale**: Number of trajectories.
