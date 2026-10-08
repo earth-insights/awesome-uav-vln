@@ -65,6 +65,21 @@
 > **A complete collection of UAV-VLN methods**
 
 ### 2026
+- **[SBFNav]Map the Possibilities: Spatial Belief Fields for Language-Goal Aerial Navigation** - Xu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.05841) | 💻 [Code](https://github.com/zitalk/PaperClaw)
+  - 📝 **Preserves multi-hypothesis target belief as a language-conditioned spatial field over a world-aligned map, then selects candidates via semantic-geometric ranking for aerial navigation**
+  - 🔧 **Method**: End-to-end | **Backbone**: transformer 
+
+- **[Skytopia]Skytopia:Monocular Drone Navigation with Action-Conditioned Latent World Models** - Zhang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.26007) |  🌍 [Web](https://eugshang.github.io/Skytopia/#citation)
+  - 📝 **Trains an action-conditioned latent world model to shape the policy backbone's geometry-aware representation via forward and inverse dynamics objectives, then discards the predictor at deployment.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen3-VL-2B-Instruct
+  
+- **[StaNav]SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery** - Jiang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.31507) |  💻 [Code](https://github.com/Eku127/SatNav)
+  - 📝 **Builds a scalable satellite-imagery benchmark with Boundary, Landmark, and Route tasks for long-horizon UAV vision-language navigation, plus a modular memory-ablation framework and satellite-to-UAV transfer.**
+  - 🔧 **Method**: End-to-end | **Backbone**:  Qwen2.5-VL-3B-Instruct
+
 - **[AirForesight]AirForesight: Current-to-Future Spatial Map Imagination with Cross-Space Planning Consistency for UAV-VLN** - Liu et al.
   - 📄 [Paper](https://arxiv.org/pdf/2608.12835) | 💻 [Code](https://github.com/iLearn-Lab/MM26-AirForesight)
   - 📝 **Learns current-map and future-map representations from multi-view observations for UAV waypoint prediction via cross-space planning consistency.**
@@ -185,7 +200,21 @@
 
 ## 🧠 End-to-End UAV-VLN Models
 > **Trainable models that directly map vision+language to actions**
+- **[SBFNav]Map the Possibilities: Spatial Belief Fields for Language-Goal Aerial Navigation** - Xu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.05841) | 💻 [Code](https://github.com/zitalk/PaperClaw)
+  - 📝 **Preserves multi-hypothesis target belief as a language-conditioned spatial field over a world-aligned map, then selects candidates via semantic-geometric ranking for aerial navigation**
+  - 🔧 **Method**: End-to-end | **Backbone**: transformer 
 
+- **[Skytopia]Skytopia:Monocular Drone Navigation with Action-Conditioned Latent World Models** - Zhang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.26007) |  🌍 [Web](https://eugshang.github.io/Skytopia/#citation)
+  - 📝 **Trains an action-conditioned latent world model to shape the policy backbone's geometry-aware representation via forward and inverse dynamics objectives, then discards the predictor at deployment.**
+  - 🔧 **Method**: End-to-end | **Backbone**: Qwen3-VL-2B-Instruct
+  
+- **[StaNav]SatNav: A Scalable Benchmark for Long-Horizon UAV Vision-Language Navigation from Satellite Imagery** - Jiang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2609.31507) |  💻 [Code](https://github.com/Eku127/SatNav)
+  - 📝 **Builds a scalable satellite-imagery benchmark with Boundary, Landmark, and Route tasks for long-horizon UAV vision-language navigation, plus a modular memory-ablation framework and satellite-to-UAV transfer.**
+  - 🔧 **Method**: End-to-end | **Backbone**:  Qwen2.5-VL-3B-Instruct
+  
 - **[AirForesight]AirForesight: Current-to-Future Spatial Map Imagination with Cross-Space Planning Consistency for UAV-VLN** - Liu et al.
   - 📄 [Paper](https://arxiv.org/pdf/2608.12835) | 💻 [Code](https://github.com/iLearn-Lab/MM26-AirForesight)
   - 📝 **Learns current-map and future-map representations from multi-view observations for UAV waypoint prediction via cross-space planning consistency.**
