@@ -65,6 +65,16 @@
 > **A complete collection of UAV-VLN methods**
 
 ### 2026
+- **[SkyAgent]SkyAgent: Revisable Target Memory for Continuous Aerial Search** - Yang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2610.23293) | 💻 [Code](https://github.com/ykb19/SkyAgent)
+  - 📝 Revisable target memory enabling target state updates and reuse for continuous aerial search
+  - 🔧 Method: Agent 
+
+- **[OpenFlyV2]OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation** - Liu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2610.39287) | 💻 [Code](https://github.com/Ideal-ljl/AeroBrain)
+  - 📝 Onboard vision-language-action model for aerial perception and navigation
+  - 🔧 Method: End-to-end  | Backbone:  Qwen3.5-VL
+
 - **[SBFNav]Map the Possibilities: Spatial Belief Fields for Language-Goal Aerial Navigation** - Xu et al.
   - 📄 [Paper](https://arxiv.org/pdf/2609.05841) | 💻 [Code](https://github.com/zitalk/PaperClaw)
   - 📝 **Preserves multi-hypothesis target belief as a language-conditioned spatial field over a world-aligned map, then selects candidates via semantic-geometric ranking for aerial navigation**
@@ -145,6 +155,16 @@
   - 🔧 **Method**: End-to-end 
 
 ### 2025
+- **[UAV-ON]UAV-ON: A Benchmark for Open-World Object Goal Navigation with Aerial Agents** - Xiao et al. *ACM MM 2025*
+  - 📄 [Paper](https://arxiv.org/pdf/2508.00288) | 💻 [Code](https://github.com/iLearn-Lab/ACMMM25-UAV_ON)
+  - 📝 Benchmark for open-world object goal navigation with aerial agents
+  - 🔧 Method: Agent 
+
+- **[CityAVOS]Towards Autonomous UAV Visual Object Search in City Space: Benchmark and Agentic Methodology** -  Ji et al. *AAAI 2026*
+  - 📄 [Paper](https://arxiv.org/pdf/2505.08765) | 💻 [Code](https://github.com/jiyatai/CityAVOS)
+  - 📝 Benchmark and agentic methodology for autonomous UAV visual object search in city space
+  - 🔧 Method: Map Agent
+
 - **[LongFly]LongFly: Long-Horizon UAV Vision-and-Language Navigation with Spatiotemporal Context Integration** - Jiang et al. *ICLR 2026*
   - 📄 [Paper](https://arxiv.org/pdf/2512.22010v1)
   - 📝 **Proposes a spatiotemporal context modeling framework with slot-based historical image compression and trajectory encoding, compressing multi-view history into compact representations for long-horizon UAV VLN**
@@ -200,6 +220,12 @@
 
 ## 🧠 End-to-End UAV-VLN Models
 > **Trainable models that directly map vision+language to actions**
+
+- **[OpenFlyV2]OpenFlyV2: An onboard vision-language-action model for aerial perception and navigation** - Liu et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2610.39287) | 💻 [Code](https://github.com/Ideal-ljl/AeroBrain)
+  - 📝 Onboard vision-language-action model for aerial perception and navigation
+  - 🔧 Method: End-to-end  | Backbone:  Qwen3.5-VL
+  
 - **[SBFNav]Map the Possibilities: Spatial Belief Fields for Language-Goal Aerial Navigation** - Xu et al.
   - 📄 [Paper](https://arxiv.org/pdf/2609.05841) | 💻 [Code](https://github.com/zitalk/PaperClaw)
   - 📝 **Preserves multi-hypothesis target belief as a language-conditioned spatial field over a world-aligned map, then selects candidates via semantic-geometric ranking for aerial navigation**
@@ -274,6 +300,21 @@
 
 ## 🗺️ Semantic Cognitive Mapping & Zero Shot
 > **Methods that explicitly build semantic-aware spatial representations or propose a pipeline for zero-shot or training-free navigation.**
+
+- **[SkyAgent]SkyAgent: Revisable Target Memory for Continuous Aerial Search** - Yang et al.
+  - 📄 [Paper](https://arxiv.org/pdf/2610.23293) | 💻 [Code](https://github.com/ykb19/SkyAgent)
+  - 📝 Revisable target memory enabling target state updates and reuse for continuous aerial search
+  - 🔧 Method: Agent 
+
+- **[UAV-ON]UAV-ON: A Benchmark for Open-World Object Goal Navigation with Aerial Agents** - Xiao et al. *ACM MM 2025*
+  - 📄 [Paper](https://arxiv.org/pdf/2508.00288) | 💻 [Code](https://github.com/iLearn-Lab/ACMMM25-UAV_ON)
+  - 📝 Benchmark for open-world object goal navigation with aerial agents
+  - 🔧 Method: Agent 
+
+- **[CityAVOS]Towards Autonomous UAV Visual Object Search in City Space: Benchmark and Agentic Methodology** -  Ji et al. *AAAI 2026*
+  - 📄 [Paper](https://arxiv.org/pdf/2505.08765) | 💻 [Code](https://github.com/jiyatai/CityAVOS)
+  - 📝 Benchmark and agentic methodology for autonomous UAV visual object search in city space
+  - 🔧 Method: Map Agent
 
 - **[NavDreamer]NavDreamer: Video Models as Zero-Shot 3D Navigators** - Huang et al. 
   - 📄 [Paper](https://arxiv.org/pdf/2602.09765) 
