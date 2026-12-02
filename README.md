@@ -428,6 +428,8 @@
 - [Sautenich/Awesome-Aerial-Vision-Language-Navigation](https://github.com/Sautenich/Awesome-Aerial-Vision-Language-Navigation)
 
 
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
+
 - [Jiaaqiliu/Awesome-VLA-Robotics](https://github.com/Jiaaqiliu/Awesome-VLA-Robotics)
 
 - [TheBrainLab/Awesome-VLA-UAVs](https://github.com/TheBrainLab/Awesome-VLA-UAVs)
