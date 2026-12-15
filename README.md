@@ -65,6 +65,11 @@
 > **A complete collection of UAV-VLN methods**
 
 ### 2026
+- **[SimpleUAV]A Simple Yet Effective Agent for Open-World Aerial Object Search** - Hao et al. *arXiv 2026*
+  - 📄 [Paper](https://arxiv.org/pdf/2611.34115) | 💻 [Code](https://github.com/beilu-zhuma/SimpleUAV)
+  - 📝 Training-free aerial object search with a frozen VLM that locates targets in the current view and chooses actions using search history and motion feedback
+  - 🔧 Method: Agent
+
 - **[SkyAgent]SkyAgent: Revisable Target Memory for Continuous Aerial Search** - Yang et al.
   - 📄 [Paper](https://arxiv.org/pdf/2610.23293) | 💻 [Code](https://github.com/ykb19/SkyAgent)
   - 📝 Revisable target memory enabling target state updates and reuse for continuous aerial search
@@ -300,6 +305,11 @@
 
 ## 🗺️ Semantic Cognitive Mapping & Zero Shot
 > **Methods that explicitly build semantic-aware spatial representations or propose a pipeline for zero-shot or training-free navigation.**
+
+- **[SimpleUAV]A Simple Yet Effective Agent for Open-World Aerial Object Search** - Hao et al. *arXiv 2026*
+  - 📄 [Paper](https://arxiv.org/pdf/2611.34115) | 💻 [Code](https://github.com/beilu-zhuma/SimpleUAV)
+  - 📝 Training-free aerial object search with a frozen VLM that locates targets in the current view and chooses actions using search history and motion feedback
+  - 🔧 Method: Agent
 
 - **[SkyAgent]SkyAgent: Revisable Target Memory for Continuous Aerial Search** - Yang et al.
   - 📄 [Paper](https://arxiv.org/pdf/2610.23293) | 💻 [Code](https://github.com/ykb19/SkyAgent)
